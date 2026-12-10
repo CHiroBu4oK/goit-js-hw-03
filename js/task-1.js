@@ -1,7 +1,7 @@
 'use strict';
 function slugify(title){
     const arg=Array.from(title);
-    return arg.toLoverCase().join('-');
+    return arg.toLowerCase().split(' ').join('-');
 }
 console.log(slugify("Arrays for beginners")); // "arrays-for-beginners"
 console.log(slugify("English for developer")); // "english-for-developer"
